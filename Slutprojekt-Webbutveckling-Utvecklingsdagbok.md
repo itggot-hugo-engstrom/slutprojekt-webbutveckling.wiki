@@ -5,3 +5,11 @@ Fixat planeringen och skisser för mesta dels.
 Att fokusera och att jag spenderade för lång tid på skisser.
 ## Vad ska göras nästa gång?
 Avsluta planeringen och göra layouten och sen börja med sidan.
+
+# 27/4 - 2018
+## Vad har jag gjort idag?
+Börjat på hemsidan och implementerat stasis och scss.
+## Vad gick dåligt?
+Att få css:en att funka och hur jag borde gå tillväga för att göra det så smidigt som möjligt. css:en vill inte funka och kraschar ibland.
+## Vad ska göras nästa gång?
+Fortsätta på css:en. Ha klart grunden, homepage och börja jobba på headerns transitions.
