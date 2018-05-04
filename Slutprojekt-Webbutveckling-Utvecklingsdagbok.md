@@ -13,3 +13,11 @@ Börjat på hemsidan och implementerat stasis och scss.
 Att få css:en att funka och hur jag borde gå tillväga för att göra det så smidigt som möjligt. css:en vill inte funka och kraschar ibland.
 ## Vad ska göras nästa gång?
 Fortsätta på css:en. Ha klart grunden, homepage och börja jobba på headerns transitions.
+
+# 4/5 - 2018
+## Vad har jag gjort idag?
+Fixat hemsidan och länkarna till de olika delsidorna. Jag har också fixat navbar till headern.
+## Vad gick dåligt?
+Javaskripten var jobbig att få att funka. Sen hade jag några smärre problem med css:en men de gick snabbt att åtgärda.
+## Vad ska göras nästa gång?
+Börja jobba på delsidorna och göra hemsidan snygg.
