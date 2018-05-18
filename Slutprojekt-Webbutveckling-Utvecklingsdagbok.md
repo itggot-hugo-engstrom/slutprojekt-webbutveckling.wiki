@@ -21,3 +21,11 @@ Fixat hemsidan och länkarna till de olika delsidorna. Jag har också fixat navb
 Javaskripten var jobbig att få att funka. Sen hade jag några smärre problem med css:en men de gick snabbt att åtgärda.
 ## Vad ska göras nästa gång?
 Börja jobba på delsidorna och göra hemsidan snygg.
+
+# 18/5 - 2018
+## Vad har jag gjort idag?
+Jag försökte att fixa menyn i mobilversionen. 
+## Vad gick dåligt?
+Att fixa menyn i mobilversionen. Jag fick inte bort dropdown menyn från desktopversionen och så kunde jag inte komma på hur jag skulle få min css att synas på mina delsidor.
+## Vad ska göras nästa gång?
+Göra det jag försökte denna lektion.
