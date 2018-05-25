@@ -29,3 +29,11 @@ Jag försökte att fixa menyn i mobilversionen.
 Att fixa menyn i mobilversionen. Jag fick inte bort dropdown menyn från desktopversionen och så kunde jag inte komma på hur jag skulle få min css att synas på mina delsidor.
 ## Vad ska göras nästa gång?
 Göra det jag försökte denna lektion.
+
+# 18/5 - 2018
+## Vad har jag gjort idag?
+Jag försökte fixa delsidor. 
+## Vad gick dåligt?
+Det gick inte att fixa delsidorna eller så att headern visades.
+## Vad ska göras nästa gång?
+:(.
